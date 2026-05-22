@@ -1,0 +1,117 @@
+CRONOGRAMA FINAL — 31/03 até 03/06
+1) COMPUTAÇÃO EM NUVEM
+
+31/03 → 09/04
+9 dias úteis
+
+Data	Atividade
+31/03	Tema 5 – Azure
+01/04	Exercícios Tema 5
+02/04	Tema 6 – AWS
+03/04	Exercícios Tema 6
+04/04	Tema 7 – Google Cloud
+06/04	Exercícios Tema 7
+07/04	Tema 8 + revisão
+08/04	Simulado 1 + correção
+09/04	Simulado 2 + Prova AV
+2) SEGURANÇA DA INFORMAÇÃO
+
+10/04 → 22/04
+(21/04 feriado excluído)
+
+9 dias úteis
+
+Data	Atividade
+10/04	Tema 5 – Boas práticas
+11/04	Exercícios Tema 5
+13/04	Tema 6 – Gestão de risco
+14/04	Exercícios Tema 6
+15/04	Tema 7 – Continuidade do negócio
+16/04	Exercícios Tema 7
+17/04	Tema 8 + revisão
+18/04	Simulado 1
+20/04	Correção + Simulado 2
+22/04	Prova AV
+3) REDES DE COMPUTADORES
+
+23/04 → 07/05
+(01/05 feriado excluído)
+
+10 dias úteis
+
+Data	Atividade
+23/04	Tema 4 – Aplicação e Transporte
+24/04	Exercícios Tema 4
+25/04	Tema 5 – Camada de Rede
+27/04	Exercícios Tema 5
+28/04	Tema 6 – Enlace e Física
+29/04	Exercícios Tema 6
+30/04	Tema 7 – Administração
+02/05	Exercícios Tema 7
+04/05	Tema 8 + mapa mental OSI
+05/05	Simulado 1
+06/05	Simulado 2 + correção
+07/05	Prova AV
+4) INTRODUÇÃO À PROGRAMAÇÃO
+
+08/05 → 20/05
+11 dias úteis
+
+Data	Atividade
+08/05	Tema 3 – Super Trunfo
+09/05	Exercícios Tema 3
+11/05	Tema 4 – Xadrez
+12/05	Exercícios Tema 4
+13/05	Tema 5 – Batalha Naval
+14/05	Exercícios Tema 5
+15/05	Revisão Tema 2 + prática
+16/05	Mini projeto
+18/05	Simulado 1
+19/05	Simulado 2 + correção
+20/05	Prova AV
+5) MATEMÁTICA E LÓGICA
+
+21/05 → 03/06
+12 dias úteis
+
+Data	Atividade
+21/05	Tema 4 – Funções
+22/05	Exercícios Tema 4
+23/05	Tema 5 – Cálculo proposicional
+25/05	Exercícios Tema 5
+26/05	Tema 6 – Predicados
+27/05	Exercícios Tema 6
+28/05	Tema 7 – Demonstração
+29/05	Exercícios Tema 7
+30/05	Tema 8 + revisão
+01/06	Simulado 1
+02/06	Simulado 2 + correção
+03/06	Prova AV
+Observação importante
+
+Se alguma prova puder ser feita antes, recomendo fortemente antecipar as provas das matérias leves.
+
+Principalmente:
+
+Nuvem
+Segurança
+
+Isso abre margem para Matemática.
+
+Minha recomendação sincera
+
+Das cinco, foque extra em:
+
+🔴 Matemática
+
+30 min extras todos os dias desde abril
+
+🔴 Programação
+
+prática de código contínua
+
+Mesmo durante outras matérias.
+
+Isso aumenta muito a chance de aprovação.
+
+Seu cronograma ficou muito bem balanceado.
